@@ -1,0 +1,57 @@
+:root{--bg:#0a1120;--surface:#101a2c;--surface2:#16233a;--line:#22344f;--text:#dbe7f5;--muted:#8fa6c2;--accent:#2dd4ee;--accent-dim:#155e6b;--up:#4ade80;--down:#f87171;--radius:10px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+header,main,footer{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding-top:28px}
+.kicker{color:var(--accent);letter-spacing:.22em;font-size:12px;font-weight:700;margin:0 0 8px}
+h1{font-size:30px;line-height:1.2;margin:0 0 10px;max-width:22em}
+h2{font-size:22px;margin:0 0 10px}
+h3{font-size:17px;margin:22px 0 8px}
+.sub{color:var(--muted);max-width:62em;margin:0 0 18px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}
+.stats div{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;min-width:120px}
+.stats dt{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.stats dd{margin:2px 0 0;font-size:17px;font-weight:650}
+.num{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+.tabs{display:flex;gap:8px;border-bottom:1px solid var(--line);padding-bottom:0;margin-bottom:20px}
+.tabs button{background:none;border:1px solid transparent;border-bottom:none;color:var(--muted);font:inherit;font-weight:600;padding:9px 16px;border-radius:8px 8px 0 0;cursor:pointer}
+.tabs button.on{background:var(--surface);color:var(--accent);border-color:var(--line)}
+.tabs button:hover{color:var(--text)}
+main{padding-bottom:30px}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:14px}
+.controls label{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.controls label.check{flex-direction:row;align-items:center;gap:6px;color:var(--text);padding-bottom:8px}
+input,select{background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit}
+input:focus,select:focus,button:focus{outline:2px solid var(--accent);outline-offset:1px}
+#q{min-width:220px}
+.count{margin:0 0 0 auto;align-self:center;color:var(--muted);font-size:14px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--muted);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+th button{background:none;border:none;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer;padding:0}
+th button:hover{color:var(--accent)}
+th button.sorted{color:var(--accent)}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--surface2)}
+tbody tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:right}
+.up{color:var(--up)} .down{color:var(--down)}
+.hint,.fine{color:var(--muted);font-size:13.5px}
+#detail{background:var(--surface2);border:1px solid var(--accent-dim);border-radius:var(--radius);padding:18px 20px;margin-bottom:18px}
+#detail h2{margin:0 0 4px}
+#detail .meta{color:var(--muted);margin:0 0 12px}
+#detail .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 14px}
+#detail .grid div{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+#detail .grid dt{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+#detail .grid dd{margin:2px 0 0;font-weight:600}
+.math{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;line-height:1.8;overflow-x:auto;margin:0 0 6px}
+.match{color:var(--up);font-weight:600}
+.mismatch{color:var(--down);font-weight:600}
+#detail ol{margin:10px 0 0;padding-left:22px}
+#detail ol li{margin-bottom:8px}
+#detail ol li b{color:var(--accent)}
+.close{float:right;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 12px;cursor:pointer;font:inherit}
+section p,section li{max-width:68em}
+footer{border-top:1px solid var(--line);padding:18px 20px 34px;color:var(--muted);font-size:13.5px}
+@media(max-width:640px){h1{font-size:24px}.stats div{min-width:44%}}
